@@ -6,7 +6,7 @@ Este proyecto consiste en una aplicación de escritorio desarrollada en Python u
 
 El sistema está diseñado bajo una **arquitectura modular por capas**, separando claramente la lógica de negocio, la interfaz gráfica y el modelo de datos, siguiendo buenas prácticas de desarrollo de software.
 
----
+
 
 ##  Objetivo
 
@@ -19,7 +19,7 @@ Implementar una aplicación que permita:
 
 -
 
-### 🔹 Descripción de capas
+###  Descripción de capas
 
 * **Modelo (`modelos`)**
   Define la estructura del objeto Visitante.
@@ -44,7 +44,7 @@ Implementar una aplicación que permita:
 * Manejo de errores con excepciones
 * Validaciones de entrada
 
----
+
 
 ## Interfaz de Usuario
 
@@ -70,14 +70,14 @@ La aplicación incluye:
   * Errores
   * Validaciones
 
----
+
 
 ##  Requisitos
 
 * Python 3.x
 * Tkinter (incluido por defecto en Python)
 
----
+
 
 ##  Ejecución del Proyecto
 
@@ -87,11 +87,9 @@ La aplicación incluye:
 
 ```bash
 python main.py
-```
 
----
 
-## 🚨 Validaciones Implementadas
+##  Validaciones Implementadas
 
 * No se permiten campos vacíos
 * No se permiten cédulas duplicadas
@@ -99,14 +97,14 @@ python main.py
 
 
 
-## 📌 Consideraciones Técnicas
+##  Consideraciones Técnicas
 
 * La lista de visitantes se mantiene en memoria (no persistente)
 * El sistema está preparado para escalar (ej: agregar base de datos)
 * La UI no contiene lógica de negocio (principio de desacoplamiento)
 
 
-## 👨‍💻 Autor
+##  Autor
 
 Reyes Vasquez Rosa Magdalena
 
